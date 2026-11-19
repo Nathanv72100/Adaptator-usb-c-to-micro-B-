@@ -50,6 +50,7 @@ connectors, while `VBUS` and `GND` provide the 5 V power path.
 | `GND` | `GND` | Ground |
 | `CC1` | 5.1 kΩ to GND | USB-C sink identification |
 | `CC2` | 5.1 kΩ to GND | USB-C sink identification |
+<img width="621" height="322" alt="Capture d&#39;écran 2026-11-18 112029" src="https://github.com/user-attachments/assets/52c471a3-a1e4-46d4-a4d7-c11e903e1603" />
 
 <img width="474" height="608" alt="Capture d&#39;écran 2026-11-18 112316" src="https://github.com/user-attachments/assets/fabb6be8-9344-42ce-83e7-fa3f1936f19a" />
 
@@ -63,6 +64,8 @@ connectors, while `VBUS` and `GND` provide the 5 V power path.
 3. The USB-C source provides its default 5 V supply on `VBUS`.
 4. Power, ground, and USB 2.0 data are transferred to the Micro-USB connector.
 5. The connected Micro-USB device can charge or communicate using USB 2.0.
+<img width="738" height="711" alt="Capture d&#39;écran 2026-11-18 112330" src="https://github.com/user-attachments/assets/731fcd09-0e8d-4ae0-8717-3af66805ebb7" />
+
 ---
 
 ## Important Notes
