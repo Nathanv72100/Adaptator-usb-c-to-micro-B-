@@ -28,8 +28,8 @@ The project includes:
 ---
 
 ## Main Components
+<img width="920" height="131" alt="image" src="https://github.com/user-attachments/assets/f0df3f63-2d7a-4570-899d-1153b5fc6677" />
 
-![[Pasted image 20261119171847.png]]
 ---
 
 ## Design
@@ -50,7 +50,8 @@ connectors, while `VBUS` and `GND` provide the 5 V power path.
 | `GND` | `GND` | Ground |
 | `CC1` | 5.1 kΩ to GND | USB-C sink identification |
 | `CC2` | 5.1 kΩ to GND | USB-C sink identification |
-![[Capture d'écran 2026-11-18 112029.png]]
+
+<img width="474" height="608" alt="Capture d&#39;écran 2026-11-18 112316" src="https://github.com/user-attachments/assets/fabb6be8-9344-42ce-83e7-fa3f1936f19a" />
 
 ---
 
@@ -62,7 +63,6 @@ connectors, while `VBUS` and `GND` provide the 5 V power path.
 3. The USB-C source provides its default 5 V supply on `VBUS`.
 4. Power, ground, and USB 2.0 data are transferred to the Micro-USB connector.
 5. The connected Micro-USB device can charge or communicate using USB 2.0.
-![[Capture d'écran 2026-11-18 112316.png]]
 ---
 
 ## Important Notes
@@ -75,5 +75,4 @@ connectors, while `VBUS` and `GND` provide the 5 V power path.
   before manufacturing.
 - Test the adapter with a current-limited power source before using it with
   sensitive equipment.
-![[Capture d'écran 2026-11-18 112330.png]]
 ---
