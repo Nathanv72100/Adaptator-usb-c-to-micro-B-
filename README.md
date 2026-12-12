@@ -32,6 +32,13 @@ The project includes:
 
 ---
 
+## Project Files
+
+- [adaptateur usb.json](./adaptateur%20usb.json) — EasyEDA schematic.
+- [PCB_adaptateur usb.json](./PCB_adaptateur%20usb.json) — EasyEDA PCB design.
+
+---
+
 ## Design
 
 The electronic schematic and PCB layout were designed using **EasyEDA**.
